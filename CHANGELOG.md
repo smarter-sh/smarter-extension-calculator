@@ -1,5 +1,11 @@
 # Changelog
 
+## [0.2.2](https://github.com/smarter-sh/smarter-extension-calculator/compare/v0.2.1...v0.2.2) (2026-12-29)
+
+### Bug Fixes
+
+* import the Extension api from its current path ([ea5d29e](https://github.com/smarter-sh/smarter-extension-calculator/commit/ea5d29e5a1fa7b05f9b9cb9801da9fb116016a89))
+
 ## [0.2.1](https://github.com/smarter-sh/smarter-extension-calculator/compare/v0.2.0...v0.2.1) (2026-10-28)
 
 ### Performance
