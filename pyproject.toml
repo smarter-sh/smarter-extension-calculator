@@ -14,6 +14,6 @@ Homepage = "https://github.com/smarter-sh/smarter-extension-calculator"
 slug = "calculator"
 package = "calculator"
 display-name = "Calculator"
-requires-smarter = ">=0.27"
+requires-smarter = ">=1.12"
 tools = ["calculator.tools:Calculator"]
 timeout = 5

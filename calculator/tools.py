@@ -2,7 +2,7 @@
 
 from pydantic import BaseModel, Field, JsonValue
 
-from smarter.apps.llmtool.extension import ExtensionContext, ExtensionToolError, SmarterExtensionTool
+from smarter.apps.backoffice.llmtool.extension import ExtensionContext, ExtensionToolError, SmarterExtensionTool
 
 from .evaluator import CalculatorError, evaluate
 

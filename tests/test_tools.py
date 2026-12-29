@@ -6,7 +6,7 @@ import unittest
 from calculator.evaluator import CalculatorError, evaluate
 from calculator.tools import Calculator
 
-from smarter.apps.llmtool.extension.testing import call_tool
+from smarter.apps.backoffice.llmtool.extension.testing import call_tool
 
 
 class TestEvaluator(unittest.TestCase):
